@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>成语连线 Match-Up</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Chinese Idiom Match-Up</p>
+          <h1>成语连线小游戏</h1>
+          <p class="subtitle">
+            选中左侧成语，再点右侧英文解释完成匹配。答对连线、答错扣分，争取最快完成！
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <span class="label">Time</span>
+            <span id="time" class="value">00:00</span>
+          </div>
+          <div class="stat">
+            <span class="label">Score</span>
+            <span id="score" class="value">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">Mistakes</span>
+            <span id="mistakes" class="value">0</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="board">
+        <table class="match-table" aria-label="成语与英文解释列表">
+          <thead>
+            <tr>
+              <th scope="col">成语</th>
+              <th scope="col">English meaning</th>
+            </tr>
+          </thead>
+          <tbody id="match-body"></tbody>
+        </table>
+
+        <svg id="lines" class="lines" aria-hidden="true"></svg>
+      </main>
+
+      <footer class="controls">
+        <button id="reset" class="primary">重新开始</button>
+        <button id="shuffle" class="ghost">再来一局</button>
+        <button id="hint" class="ghost">提示</button>
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
